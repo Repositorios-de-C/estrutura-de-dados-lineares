@@ -2,7 +2,7 @@
 
 # 📚 Estrutura de Dados em <img src="https://skillicons.dev/icons?i=c" />
 
-**Minha jornada de aprendizado em Estrutura de Dados com a linguagem C**
+**Minha jornada de aprendizado em Estrutura de Dados Lineares (EDL) com a linguagem C**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Amanda--Aziz-181717?style=flat-square&logo=github)](https://github.com/Amanda-Aziz)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
