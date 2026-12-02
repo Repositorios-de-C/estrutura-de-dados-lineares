@@ -71,12 +71,12 @@ estrutura-de-dados-lineares/
 │   │       ├── main.c
 │   │       └── sobre_fila_din.md
 │   ├── 3-LISTA-UNICAMENTE-ENCADEADA/
-│   │   ├── lista.h
-│   │   ├── lista_enc.c
+│   │   ├── lista_uni_enc.h
+│   │   ├── lista_uni_enc.c
 │   │   ├── main.c
 │   │   └── sobre_lista_encadeada.md
 │   ├── 4-LISTA-DUPLAMENTE-ENCADEADA/
-│   │   ├── lista_dupl.h
+│   │   ├── lista_dupl_enc.h
 │   │   ├── lista_dupl_enc.c
 │   │   ├── main.c
 │   │   └── sobre_lista_dupl_encadeada.md
