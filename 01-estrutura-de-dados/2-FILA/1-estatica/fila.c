@@ -3,11 +3,12 @@
 #include "fila.h"
 
 struct fila{
-    int dados[MAX]; //dados é um array de int com tamanho MAX, que armazena os [elementos da fila]
+    int dados[MAX];
     int inicio;
     int final;
     int qtd;
 };
+
 
 Fila criar(){
     Fila f = malloc(sizeof(struct fila));
@@ -22,22 +23,24 @@ Fila criar(){
 
 int enfileirar(Fila f, int valor){
     if(f->qtd < MAX){
-        f->dados[f->final] = valor; //aqui adicionamos o valor no final da fila
-        f->final = (f->final + 1) % MAX; //aqui usamos o operador módulo para que, quando final chegar a MAX, ele volte para 0 (circular)
+        f->dados[f->final] = valor;
+        f->final = (f->final + 1)%MAX; //para que, quando final chegar a MAX, ele volte para 0 (circular)
         f->qtd++;
         return 1;
     }
     return 0;
 }
 
+
 int desenfileirar(Fila f){
     if(f->qtd > 0){
-        f->inicio = (f->inicio + 1) % MAX;
+        f->inicio = (f->inicio + 1) % MAX; //aqui usamos o operador módulo para que, quando inicio chegar a MAX, ele volte para 0 (circular)
         f->qtd--;
         return 1;
     }
     return 0;       
 }
+
 
 int acessar_inicio(Fila f){
     if(f->qtd > 0){

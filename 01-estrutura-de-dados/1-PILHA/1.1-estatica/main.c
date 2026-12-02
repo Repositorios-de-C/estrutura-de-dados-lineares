@@ -8,7 +8,7 @@ int main(){
     empilhar(p, 70);
     empilhar(p, 20);
 
-    printf("\n1º TOPO DA PILHA: %d\n", acessar_topo(p));
+    printf("\n1 TOPO DA PILHA: %d\n", acessar_topo(p));
     
     desempilhar(p);
     desempilhar(p);
@@ -17,6 +17,7 @@ int main(){
     empilhar(p, 100);
     empilhar(p, 200); //A pilha nao comporta mais de 4, entao ele não entra
     
-    printf("2º TOPO DA PILHA: %d\n", acessar_topo(p));
+    printf("2 TOPO DA PILHA: %d\n", acessar_topo(p));
+    printf("\n");
     destruir(p);
 }
